@@ -1,0 +1,7 @@
+node_modules
+client/node_modules
+client_v2/node_modules
+server/node_modules
+.env
+.env.local
+.env.example
